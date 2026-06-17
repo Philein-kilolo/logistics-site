@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrackFlow Logistics Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>TrackFlow</h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="shipments.html">
+                    <i class="fa-solid fa-truck"></i>
+                    Shipments
+                </a>
+            </li>
+
+            <li>
+                <a href="analytics.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Analytics
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div>
+                <h1>Logistics Dashboard</h1>
+                <p>Monitor deliveries and shipment activities</p>
+            </div>
+
+            <button id="openModal">
+                Add Shipment
+            </button>
+
+        </header>
+
+        <!-- TRACKING CARDS -->
+        <section class="cards">
+
+            <div class="card">
+                <i class="fa-solid fa-box"></i>
+                <h2>120</h2>
+                <p>Delivered Packages</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h2>45</h2>
+                <p>In Transit</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-clock"></i>
+                <h2>18</h2>
+                <p>Pending Deliveries</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h2>7</h2>
+                <p>Delayed Orders</p>
+            </div>
+
+        </section>
+
+        <!-- RECENT SHIPMENTS -->
+        <section class="table-section">
+
+            <div class="section-title">
+                <h2>Recent Shipments</h2>
+            </div>
+
+            <table>
+
+                <tr>
+                    <th>Tracking ID</th>
+                    <th>Destination</th>
+                    <th>Status</th>
+                    <th>Driver</th>
+                </tr>
+
+                <tr>
+                    <td>TRK-1001</td>
+                    <td>Lagos</td>
+                    <td>
+                        <span class="delivered">
+                            Delivered
+                        </span>
+                    </td>
+                    <td>James</td>
+                </tr>
+
+                <tr>
+                    <td>TRK-1002</td>
+                    <td>Abuja</td>
+                    <td>
+                        <span class="transit">
+                            In Transit
+                        </span>
+                    </td>
+                    <td>Michael</td>
+                </tr>
+
+                <tr>
+                    <td>TRK-1003</td>
+                    <td>Kano</td>
+                    <td>
+                        <span class="delayed">
+                            Delayed
+                        </span>
+                    </td>
+                    <td>David</td>
+                </tr>
+
+                <tr>
+                    <td>TRK-1004</td>
+                    <td>Maiduguri</td>
+                    <td>
+                        <span class="transit">
+                            In Transit
+                        </span>
+                    </td>
+                    <td>John</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- QUICK STATS -->
+        <section class="stats-section">
+
+            <div class="stats-box">
+                <h3>Total Drivers</h3>
+                <p>120 Active Drivers</p>
+            </div>
+
+            <div class="stats-box">
+                <h3>Total Revenue</h3>
+                <p>$45,000</p>
+            </div>
+
+            <div class="stats-box">
+                <h3>Warehouse Capacity</h3>
+                <p>78% Used</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span class="close">
+            &times;
+        </span>
+
+        <h2>Add New Shipment</h2>
+
+        <form>
+
+            <input type="text" placeholder="Tracking ID">
+
+            <input type="text" placeholder="Destination">
+
+            <input type="text" placeholder="Driver Name">
+
+            <select>
+                <option>Status</option>
+                <option>Delivered</option>
+                <option>In Transit</option>
+                <option>Pending</option>
+                <option>Delayed</option>
+            </select>
+
+            <button type="submit">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
